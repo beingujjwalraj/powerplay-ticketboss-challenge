@@ -10,6 +10,12 @@ The project consists of:
 
 ## 🚀 Live Demo & Usage
 
+
+
+https://github.com/user-attachments/assets/de44c26e-2bba-462b-a2c4-5c33a12f79b7
+
+
+
 This solution includes a **web interface**, so no external API client (like Postman or curl) is required for testing.
 
 Once the server is running, open your browser and navigate to:
