@@ -1,0 +1,22 @@
+{
+  "name": "ticketboss-fullstack",
+  "version": "1.0.0",
+  "description": "Full-stack event ticketing API for the Powerplay coding challenge.",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "api",
+    "nodejs",
+    "express",
+    "frontend"
+  ],
+  "author": "Your Name Here",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
+
